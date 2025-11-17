@@ -1,0 +1,5 @@
+{
+  "name": "SkyPatrol",
+  "description": "SkyPatrol is an AI-powered tool for analyzing and segmenting aerial images of construction sites, rooftops, and buildings, providing high-contrast masks for easy analysis.",
+  "requestFramePermissions": []
+}
